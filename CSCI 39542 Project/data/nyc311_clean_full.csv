@@ -1,0 +1,146 @@
+unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor,location_type,incident_zip,city,borough,status,open_data_channel_type,hour_of_day,day_of_week,is_weekend,resolution_minutes,is_resolved,complaint_type_grp
+68982192,2026-05-14 02:49:14,,DOT,Department of Transportation,Street Condition,Pothole,,11373,QUEENS,QUEENS,Open,UNKNOWN,2,Thursday,0,,0,Street Condition
+68979292,2026-05-14 02:39:57,,DOT,Department of Transportation,Street Condition,Pothole,,11373,QUEENS,QUEENS,Open,UNKNOWN,2,Thursday,0,,0,Street Condition
+68981386,2026-05-14 02:38:39,,DSNY,Department of Sanitation,Graffiti,Graffiti,Mixed Use,11225,BROOKLYN,BROOKLYN,Open,UNKNOWN,2,Thursday,0,,0,Other
+68977827,2026-05-14 02:19:31,,DOT,Department of Transportation,Street Condition,Pothole,,11373,QUEENS,QUEENS,Open,UNKNOWN,2,Thursday,0,,0,Street Condition
+68986464,2026-05-14 02:18:09,,DOT,Department of Transportation,Street Condition,Pothole,,11435,QUEENS,QUEENS,Open,UNKNOWN,2,Thursday,0,,0,Street Condition
+68984561,2026-05-14 02:16:46,2026-05-14 02:16:46,DOT,Department of Transportation,Street Condition,Pothole,,11435,QUEENS,QUEENS,Closed,UNKNOWN,2,Thursday,0,0.0,1,Street Condition
+68979293,2026-05-14 02:15:25,,DOT,Department of Transportation,Street Condition,Pothole,,11435,QUEENS,QUEENS,Open,UNKNOWN,2,Thursday,0,,0,Street Condition
+68981718,2026-05-14 02:11:36,2026-05-14 02:11:36,DOT,Department of Transportation,Street Condition,Pothole,,11372,QUEENS,QUEENS,Closed,UNKNOWN,2,Thursday,0,0.0,1,Street Condition
+68982193,2026-05-14 02:11:13,,DOT,Department of Transportation,Street Condition,Pothole,,11372,QUEENS,QUEENS,Open,UNKNOWN,2,Thursday,0,,0,Street Condition
+68982183,2026-05-14 01:53:47,,DOT,Department of Transportation,Street Condition,Pothole,,11220,BROOKLYN,BROOKLYN,Open,UNKNOWN,1,Thursday,0,,0,Street Condition
+68976412,2026-05-14 01:37:27,,DOT,Department of Transportation,Street Condition,Pothole,,11379,QUEENS,QUEENS,Open,UNKNOWN,1,Thursday,0,,0,Street Condition
+68986453,2026-05-14 01:36:09,,DOT,Department of Transportation,Street Condition,Pothole,,11203,BROOKLYN,BROOKLYN,Open,UNKNOWN,1,Thursday,0,,0,Street Condition
+68986706,2026-05-14 01:34:43,,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,Street/Sidewalk,11428,,QUEENS,In Progress,MOBILE,1,Thursday,0,,0,Noise - Vehicle
+68979524,2026-05-14 01:32:52,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,11214,BROOKLYN,BROOKLYN,In Progress,PHONE,1,Thursday,0,,0,Noise - Residential
+68986591,2026-05-14 01:32:23,,DOHMH,Department of Health and Mental Hygiene,Indoor Air Quality,Chemical Vapors/Gases/Odors,3+ Family Apartment Building,10027,NEW YORK,MANHATTAN,In Progress,PHONE,1,Thursday,0,,0,Other
+68979495,2026-05-14 01:31:40,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11218,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68982407,2026-05-14 01:31:09,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10459,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68979525,2026-05-14 01:30:44,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68985261,2026-05-14 01:30:38,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,10031,NEW YORK,MANHATTAN,In Progress,ONLINE,1,Thursday,0,,0,Noise - Street/Sidewalk
+68979535,2026-05-14 01:30:16,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11374,REGO PARK,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68980967,2026-05-14 01:29:44,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11206,BROOKLYN,BROOKLYN,In Progress,PHONE,1,Thursday,0,,0,Noise - Residential
+68980972,2026-05-14 01:29:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,11378,MASPETH,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Noise - Street/Sidewalk
+68982403,2026-05-14 01:28:33,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,11385,RIDGEWOOD,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68980955,2026-05-14 01:28:22,,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,Store/Commercial,10014,NEW YORK,MANHATTAN,In Progress,PHONE,1,Thursday,0,,0,Other
+68976020,2026-05-14 01:28:19,2026-05-14 01:33:07,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10467,BRONX,BRONX,Closed,PHONE,1,Thursday,0,4.8,1,Noise - Residential
+68978985,2026-05-14 01:27:01,2026-05-14 01:33:58,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,10002,,MANHATTAN,Closed,PHONE,1,Thursday,0,6.95,1,Noise - Street/Sidewalk
+68985227,2026-05-14 01:26:56,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10029,NEW YORK,MANHATTAN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68985225,2026-05-14 01:26:54,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11235,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Illegal Parking
+68983830,2026-05-14 01:26:30,,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,11372,JACKSON HEIGHTS,QUEENS,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68979484,2026-05-14 01:25:53,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11218,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68979365,2026-05-14 01:25:38,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,11221,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Blocked Driveway
+68982379,2026-05-14 01:25:30,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,10033,NEW YORK,MANHATTAN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68982373,2026-05-14 01:24:40,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11235,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Illegal Parking
+68976971,2026-05-14 01:24:16,,DSNY,Department of Sanitation,Residential Disposal Complaint,Bin Not Used,Street,11218,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Other
+68986692,2026-05-14 01:23:45,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68982371,2026-05-14 01:23:42,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11219,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Illegal Parking
+68983824,2026-05-14 01:23:30,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11216,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68986702,2026-05-14 01:23:26,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,11217,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Street/Sidewalk
+68985248,2026-05-14 01:22:30,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Store/Commercial,10040,NEW YORK,MANHATTAN,In Progress,MOBILE,1,Thursday,0,,0,Other
+68978093,2026-05-14 01:21:35,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10459,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68985260,2026-05-14 01:21:31,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,11217,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Street/Sidewalk
+68976618,2026-05-14 01:21:10,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10455,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Illegal Parking
+68980929,2026-05-14 01:21:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10040,NEW YORK,MANHATTAN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68983823,2026-05-14 01:20:57,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11102,ASTORIA,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68980969,2026-05-14 01:20:55,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11230,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68976651,2026-05-14 01:20:25,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10468,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68985228,2026-05-14 01:20:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11377,WOODSIDE,QUEENS,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68976602,2026-05-14 01:19:50,,DOHMH,Department of Health and Mental Hygiene,Food Establishment,Rodents/Insects/Garbage,Restaurant/Bar/Deli/Bakery,11692,ARVERNE,QUEENS,In Progress,PHONE,1,Thursday,0,,0,Other
+68979528,2026-05-14 01:19:48,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10452,BRONX,BRONX,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68976662,2026-05-14 01:19:43,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11231,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68979366,2026-05-14 01:19:42,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,10458,BRONX,BRONX,In Progress,PHONE,1,Thursday,0,,0,Blocked Driveway
+68982412,2026-05-14 01:19:35,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10457,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68978082,2026-05-14 01:19:13,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10459,BRONX,BRONX,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68983684,2026-05-14 01:18:25,,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,11102,ASTORIA,QUEENS,In Progress,PHONE,1,Thursday,0,,0,Blocked Driveway
+68978392,2026-05-14 01:18:05,,DOHMH,Department of Health and Mental Hygiene,Rodent,Condition Attracting Rodents,1-2 Family Mixed Use Building,11218,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Other
+68979526,2026-05-14 01:18:04,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,11216,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68976615,2026-05-14 01:17:44,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11214,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68982375,2026-05-14 01:17:40,,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,Street/Sidewalk,11204,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Illegal Parking
+68985157,2026-05-14 01:17:37,,DPR,Department of Parks and Recreation,Illegal Tree Damage,Trunk Damaged,Street,11429,QUEENS VILLAGE,QUEENS,In Progress,MOBILE,1,Thursday,0,,0,Other
+68978051,2026-05-14 01:17:09,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11367,FLUSHING,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Illegal Parking
+68982396,2026-05-14 01:16:38,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10467,BRONX,BRONX,In Progress,PHONE,1,Thursday,0,,0,Noise - Residential
+68984147,2026-05-14 01:16:30,,DSNY,Department of Sanitation,Residential Disposal Complaint,Bin Not Used,Sidewalk,11203,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Other
+68985230,2026-05-14 01:15:23,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11221,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68979510,2026-05-14 01:15:17,,NYPD,New York City Police Department,Illegal Parking,Unauthorized Bus Layover,Street/Sidewalk,11204,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68978113,2026-05-14 01:15:10,,DOT,Department of Transportation,Street Condition,Cave-in,Street,10460,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Street Condition
+68976649,2026-05-14 01:13:59,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,11216,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68984489,2026-05-14 01:13:33,2026-05-14 01:32:29,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,11211,BROOKLYN,BROOKLYN,Closed,ONLINE,1,Thursday,0,18.933333333333334,1,Blocked Driveway
+68981844,2026-05-14 01:11:25,2026-05-14 01:14:43,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,10473,BRONX,BRONX,Closed,PHONE,1,Thursday,0,3.3,1,Noise - Residential
+68982397,2026-05-14 01:11:11,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10002,NEW YORK,MANHATTAN,In Progress,PHONE,1,Thursday,0,,0,Noise - Residential
+68982553,2026-05-14 01:10:10,,DSNY,Department of Sanitation,Dirty Condition,Trash,Sidewalk,11368,CORONA,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Other
+68983825,2026-05-14 01:09:48,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11219,BROOKLYN,BROOKLYN,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68976071,2026-05-14 01:09:40,2026-05-14 01:25:23,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,10006,NEW YORK,MANHATTAN,Closed,ONLINE,1,Thursday,0,15.716666666666667,1,Noise - Residential
+68976647,2026-05-14 01:08:56,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10468,BRONX,BRONX,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68979534,2026-05-14 01:07:53,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11230,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68980960,2026-05-14 01:07:36,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68980968,2026-05-14 01:06:36,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,10303,STATEN ISLAND,STATEN ISLAND,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68985257,2026-05-14 01:06:34,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11230,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68983899,2026-05-14 01:06:32,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,Street/Sidewalk,10025,NEW YORK,MANHATTAN,In Progress,MOBILE,1,Thursday,0,,0,Other
+68985253,2026-05-14 01:05:41,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11356,COLLEGE POINT,QUEENS,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68976619,2026-05-14 01:03:56,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,10029,NEW YORK,MANHATTAN,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68985254,2026-05-14 01:03:52,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10457,BRONX,BRONX,In Progress,PHONE,1,Thursday,0,,0,Noise - Residential
+68982418,2026-05-14 01:03:06,,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,10469,BRONX,BRONX,In Progress,PHONE,1,Thursday,0,,0,Noise - Residential
+68976655,2026-05-14 01:02:37,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,1,Thursday,0,,0,Noise - Residential
+68984686,2026-05-14 01:01:42,2026-05-14 01:25:35,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,11222,BROOKLYN,BROOKLYN,Closed,MOBILE,1,Thursday,0,23.883333333333333,1,Noise - Street/Sidewalk
+68977533,2026-05-14 01:01:27,2026-05-14 01:16:09,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,10458,BRONX,BRONX,Closed,ONLINE,1,Thursday,0,14.7,1,Noise - Street/Sidewalk
+68987005,2026-05-14 01:01:20,,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,11385,RIDGEWOOD,QUEENS,In Progress,MOBILE,1,Thursday,0,,0,Illegal Parking
+68982399,2026-05-14 01:00:45,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,11249,BROOKLYN,BROOKLYN,In Progress,MOBILE,1,Thursday,0,,0,Noise - Residential
+68979375,2026-05-14 01:00:45,,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,11356,COLLEGE POINT,QUEENS,In Progress,PHONE,1,Thursday,0,,0,Blocked Driveway
+68979807,2026-05-14 01:00:35,,DOHMH,Department of Health and Mental Hygiene,Rodent,Rat Sighting,3+ Family Mixed Use Building,11234,BROOKLYN,BROOKLYN,In Progress,PHONE,1,Thursday,0,,0,Other
+68979536,2026-05-14 00:59:25,,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,11104,SUNNYSIDE,QUEENS,In Progress,MOBILE,0,Thursday,0,,0,Noise - Residential
+68982697,2026-05-14 00:59:06,,DOHMH,Department of Health and Mental Hygiene,Rodent,Rat Sighting,1-2 Family Dwelling,10461,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Other
+68976658,2026-05-14 00:58:43,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10029,NEW YORK,MANHATTAN,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68980152,2026-05-14 00:58:42,2026-05-14 01:06:43,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,Street/Sidewalk,11249,BROOKLYN,BROOKLYN,Closed,MOBILE,0,Thursday,0,8.016666666666667,1,Noise - Vehicle
+68985886,2026-05-14 00:57:44,2026-05-14 01:11:06,NYPD,New York City Police Department,Noise - Commercial,Car/Truck Horn,Store/Commercial,11206,BROOKLYN,BROOKLYN,Closed,MOBILE,0,Thursday,0,13.366666666666667,1,Other
+68980367,2026-05-14 00:57:28,2026-05-14 01:14:25,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10466,BRONX,BRONX,Closed,PHONE,0,Thursday,0,16.95,1,Noise - Residential
+68986527,2026-05-14 00:56:40,,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,Street/Sidewalk,11378,MASPETH,QUEENS,In Progress,ONLINE,0,Thursday,0,,0,Other
+68981848,2026-05-14 00:56:33,2026-05-14 01:32:22,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,11368,CORONA,QUEENS,Closed,PHONE,0,Thursday,0,35.81666666666667,1,Noise - Street/Sidewalk
+68983685,2026-05-14 00:56:12,,NYPD,New York City Police Department,Blocked Driveway,Partial Access,Street/Sidewalk,11435,JAMAICA,QUEENS,In Progress,ONLINE,0,Thursday,0,,0,Blocked Driveway
+68983818,2026-05-14 00:55:05,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68976656,2026-05-14 00:55:01,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,11223,BROOKLYN,BROOKLYN,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68981492,2026-05-14 00:54:10,2026-05-14 01:20:04,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,Street/Sidewalk,11354,FLUSHING,QUEENS,Closed,ONLINE,0,Thursday,0,25.9,1,Illegal Parking
+68982404,2026-05-14 00:53:50,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10456,BRONX,BRONX,In Progress,PHONE,0,Thursday,0,,0,Noise - Residential
+68986689,2026-05-14 00:53:40,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10457,BRONX,BRONX,In Progress,PHONE,0,Thursday,0,,0,Noise - Residential
+68978349,2026-05-14 00:53:26,,DSNY,Department of Sanitation,Obstruction,Merchandise,Sidewalk,11226,BROOKLYN,BROOKLYN,In Progress,ONLINE,0,Thursday,0,,0,Other
+68984673,2026-05-14 00:52:56,2026-05-14 00:54:20,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,10033,NEW YORK,MANHATTAN,Closed,PHONE,0,Thursday,0,1.4,1,Noise - Residential
+68976665,2026-05-14 00:52:51,,NYPD,New York City Police Department,Noise - Residential,Loud Television,Residential Building/House,10465,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68986705,2026-05-14 00:52:17,,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,11372,JACKSON HEIGHTS,QUEENS,In Progress,MOBILE,0,Thursday,0,,0,Noise - Vehicle
+68983264,2026-05-14 00:52:04,2026-05-14 01:09:04,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11419,SOUTH RICHMOND HILL,QUEENS,Closed,ONLINE,0,Thursday,0,17.0,1,Noise - Residential
+68976083,2026-05-14 00:51:44,2026-05-14 01:19:51,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,10026,NEW YORK,MANHATTAN,Closed,ONLINE,0,Thursday,0,28.116666666666667,1,Noise - Street/Sidewalk
+68977907,2026-05-14 00:51:12,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,11218,BROOKLYN,BROOKLYN,In Progress,PHONE,0,Thursday,0,,0,Blocked Driveway
+68984689,2026-05-14 00:51:05,2026-05-14 01:19:39,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,10026,NEW YORK,MANHATTAN,Closed,ONLINE,0,Thursday,0,28.566666666666666,1,Noise - Street/Sidewalk
+68986125,2026-05-14 00:51:04,2026-05-14 01:25:14,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,11101,LONG ISLAND CITY,QUEENS,Closed,MOBILE,0,Thursday,0,34.166666666666664,1,Noise - Street/Sidewalk
+68979531,2026-05-14 00:51:01,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10461,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68978083,2026-05-14 00:50:53,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68983806,2026-05-14 00:50:20,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,10457,BRONX,BRONX,In Progress,MOBILE,0,Thursday,0,,0,Illegal Parking
+68986699,2026-05-14 00:50:10,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11210,BROOKLYN,BROOKLYN,In Progress,PHONE,0,Thursday,0,,0,Noise - Residential
+68981069,2026-05-14 00:48:47,,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,Park/Playground,10459,BRONX,BRONX,In Progress,MOBILE,0,Thursday,0,,0,Other
+68978087,2026-05-14 00:48:25,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10456,BRONX,BRONX,In Progress,MOBILE,0,Thursday,0,,0,Noise - Residential
+68980925,2026-05-14 00:48:07,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11204,BROOKLYN,BROOKLYN,In Progress,MOBILE,0,Thursday,0,,0,Illegal Parking
+68977439,2026-05-14 00:47:55,2026-05-14 01:24:44,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10467,BRONX,BRONX,Closed,PHONE,0,Thursday,0,36.81666666666667,1,Noise - Residential
+68984710,2026-05-14 00:47:48,2026-05-14 01:19:24,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,Street/Sidewalk,10458,BRONX,BRONX,Closed,MOBILE,0,Thursday,0,31.6,1,Noise - Street/Sidewalk
+68978096,2026-05-14 00:47:26,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,11225,BROOKLYN,BROOKLYN,In Progress,MOBILE,0,Thursday,0,,0,Noise - Residential
+68986697,2026-05-14 00:47:07,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10453,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68980275,2026-05-14 00:47:00,,DOT,Department of Transportation,Street Light Condition,Street Light Out,,10460,BRONX,BRONX,Open,UNKNOWN,0,Thursday,0,,0,Other
+68982475,2026-05-14 00:46:58,,DPR,Department of Parks and Recreation,Overgrown Tree/Branches,Hitting Phone/Cable Lines,Street,11423,HOLLIS,QUEENS,In Progress,PHONE,0,Thursday,0,,0,Other
+68978972,2026-05-14 00:46:35,2026-05-14 01:28:50,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,Street/Sidewalk,10002,NEW YORK,MANHATTAN,Closed,MOBILE,0,Thursday,0,42.25,1,Noise - Street/Sidewalk
+68982414,2026-05-14 00:46:15,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10472,BRONX,BRONX,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68981787,2026-05-14 00:46:06,2026-05-14 00:54:57,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10025,NEW YORK,MANHATTAN,Closed,MOBILE,0,Thursday,0,8.85,1,Noise - Residential
+68979502,2026-05-14 00:45:57,,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,Street/Sidewalk,11235,BROOKLYN,BROOKLYN,In Progress,MOBILE,0,Thursday,0,,0,Illegal Parking
+68983259,2026-05-14 00:45:41,2026-05-14 01:12:44,NYPD,New York City Police Department,Noise - Residential,Loud Talking,Residential Building/House,11221,BROOKLYN,BROOKLYN,Closed,PHONE,0,Thursday,0,27.05,1,Noise - Residential
+68981752,2026-05-14 00:45:26,2026-05-14 01:04:31,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,Club/Bar/Restaurant,11419,SOUTH RICHMOND HILL,QUEENS,Closed,PHONE,0,Thursday,0,19.083333333333332,1,Other
+68978098,2026-05-14 00:45:26,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10473,BRONX,BRONX,In Progress,MOBILE,0,Thursday,0,,0,Noise - Residential
+68976624,2026-05-14 00:44:41,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,Street/Sidewalk,11368,CORONA,QUEENS,In Progress,ONLINE,0,Thursday,0,,0,Illegal Parking
+68985251,2026-05-14 00:44:24,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10456,BRONX,BRONX,In Progress,MOBILE,0,Thursday,0,,0,Noise - Residential
+68979373,2026-05-14 00:44:23,,NYPD,New York City Police Department,Blocked Driveway,No Access,Street/Sidewalk,11214,BROOKLYN,BROOKLYN,In Progress,MOBILE,0,Thursday,0,,0,Blocked Driveway
+68984446,2026-05-14 00:44:04,2026-05-14 00:47:40,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,11372,JACKSON HEIGHTS,QUEENS,Closed,MOBILE,0,Thursday,0,3.6,1,Noise - Vehicle
+68976653,2026-05-14 00:43:45,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,Residential Building/House,10002,NEW YORK,MANHATTAN,In Progress,ONLINE,0,Thursday,0,,0,Noise - Residential
+68986756,2026-05-14 00:43:39,,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,Street/Sidewalk,11204,,BROOKLYN,In Progress,ONLINE,0,Thursday,0,,0,Illegal Parking
+68980368,2026-05-14 00:43:37,2026-05-14 01:18:54,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,Residential Building/House,10039,NEW YORK,MANHATTAN,Closed,PHONE,0,Thursday,0,35.28333333333333,1,Noise - Residential
+68985556,2026-05-14 00:43:17,,NYPD,New York City Police Department,Illegal Parking,Blocked Crosswalk,Street/Sidewalk,11235,BROOKLYN,BROOKLYN,In Progress,MOBILE,0,Thursday,0,,0,Illegal Parking
+68977828,2026-05-14 00:42:31,,DOT,Department of Transportation,Street Condition,Pothole,,11375,QUEENS,QUEENS,Open,UNKNOWN,0,Thursday,0,,0,Street Condition
+68978630,2026-05-14 00:42:15,2026-05-14 00:51:29,NYPD,New York City Police Department,Illegal Parking,Overnight Commercial Storage,Street/Sidewalk,11423,,QUEENS,Closed,PHONE,0,Thursday,0,9.233333333333333,1,Illegal Parking
+68980940,2026-05-14 00:41:54,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,Street/Sidewalk,11207,BROOKLYN,BROOKLYN,In Progress,PHONE,0,Thursday,0,,0,Illegal Parking
+68982545,2026-05-14 00:41:42,,DSNY,Department of Sanitation,Dirty Condition,Trash,Sidewalk,11428,QUEENS VILLAGE,QUEENS,In Progress,PHONE,0,Thursday,0,,0,Other
+68975829,2026-05-14 00:41:39,2026-05-14 00:47:26,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,Street/Sidewalk,11372,JACKSON HEIGHTS,QUEENS,Closed,MOBILE,0,Thursday,0,5.783333333333333,1,Noise - Vehicle
